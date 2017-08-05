@@ -1,0 +1,2 @@
+With this program you can monitor the actions on a computer running Linux OS. You can regularly receive data from the keyboard and screenshots of the monitor on your mail. To do this, simply set the login and password for your mail at the beginning of the program.
+Good luck in using!
